@@ -1,0 +1,53 @@
+body {
+   background: linear-gradient(to right, #6dd5ed, #2193b0);
+   font-family: sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   margin: 0;
+}
+
+@keyframes animação {
+    from {
+        top: 0px;
+        left: 0px;
+        background-color: rgba(255, 87, 51, 0.8);
+    }
+    to {
+        top: 0px;
+        left: 200px;
+        background-color: rgba(255, 195, 0, 0.8);
+    }
+}
+
+#box {
+    width: 250px;
+    height: 250px;
+    background-color: rgba(255, 87, 51, 0.8);
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 5px 5px 15px 5px rgba(0, 0, 0, 0.3);
+
+    animation-name: animação;
+    animation-duration: 5s;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-duration: alternate;
+
+    transition: all 1s;
+}
+
+#box h1 {
+    text-shadow: 2px 2px 5px black;
+}
+
+#box:hover {
+    background-color: #ff1b6b;
+    transform: scale(1.2) rotate(15deg);
+    box-shadow: 10px 10px 30px 10px rgba(0, 0, 0, 0.5);
+}
